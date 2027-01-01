@@ -1,8 +1,3 @@
-import Mathlib.Data.Nat.Basic
-import Mathlib.Data.Int.Basic
-import Mathlib.Data.List.Basic
-import Mathlib.Tactic
-
 namespace GilbreathResearch
 
 /-- Один шаг треугольника Гильбрайта: модули разностей соседних элементов -/
