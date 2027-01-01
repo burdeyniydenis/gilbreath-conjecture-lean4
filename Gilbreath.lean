@@ -96,9 +96,9 @@ theorem buffer_erosion_step (xs : List Nat) :
       · by_cases hb : b = 0 ∨ b = 2
         · have h_ab : Int.natAbs ((b : Int) - (a : Int)) = 0 ∨ Int.natAbs ((b : Int) - (a : Int)) = 2 := by
             rcases ha with rfl | rfl <;> rcases hb with rfl | rfl <;> decide
-          have h_head : Int.natAbs ((a : Int) - 1) = 1 := by
+          have h_head : Int.natAbs ((a : Int) - ((1 : Nat) : Int)) = 1 := by
             rcases ha with rfl | rfl <;> decide
-          have h_head_b : Int.natAbs ((b : Int) - 1) = 1 := by
+          have h_head_b : Int.natAbs ((b : Int) - ((1 : Nat) : Int)) = 1 := by
             rcases hb with rfl | rfl <;> decide
           simp only [step, h_head, h_head_b, bufferLen, ha, hb, h_ab, ↓reduceIte] at ih ⊢
           omega
