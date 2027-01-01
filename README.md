@@ -48,3 +48,4 @@ lake build
   url          = {https://doi.org}
 }
 ```
+[![Lean Action CI](https://github.com)](https://github.com)).
