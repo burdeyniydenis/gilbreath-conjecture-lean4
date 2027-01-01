@@ -1,0 +1,11 @@
+name = "gilbreath-conjecture-lean4"
+version = "0.1.0"
+keywords = ["math", "number-theory", "gilbreath-conjecture", "lean4"]
+defaultTargets = ["Gilbreath"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+
+[[lean_lib]]
+name = "Gilbreath"
